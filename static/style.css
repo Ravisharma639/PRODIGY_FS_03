@@ -1,0 +1,133 @@
+
+/* Base Reset & Layout */
+body {
+  background-color: #121212;
+  color: #f1f1f1;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 960px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1, h2, h3, h4 {
+  color: #f8f8f8;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #1c1c1c !important;
+  border-bottom: 1px solid #333;
+}
+.navbar a,
+.navbar span {
+  color: #f1f1f1 !important;
+  font-weight: 500;
+}
+
+/* Cards */
+.card {
+  background-color: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+.card img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Forms */
+input[type="text"],
+input[type="password"],
+input[type="number"],
+textarea,
+select {
+  background-color: #2c2c2c;
+  border: 1px solid #444;
+  color: #f1f1f1;
+  padding: 10px;
+  border-radius: 5px;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #0d6efd;
+  outline: none;
+}
+
+/* Buttons */
+button, .btn {
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+button:hover,
+.btn:hover {
+  background-color: #0b5ed7;
+}
+
+.btn-secondary {
+  background-color: #444;
+  color: white;
+}
+.btn-secondary:hover {
+  background-color: #555;
+}
+
+/* Links */
+a {
+  color: #0d6efd;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Cart Table */
+table.table-dark th,
+table.table-dark td {
+  vertical-align: middle;
+}
+
+.table-info {
+  background-color: #292b2c !important;
+  color: #fff;
+}
+
+/* Utilities */
+.text-center {
+  text-align: center;
+}
+.text-end {
+  text-align: right;
+}
+
+/* Alerts & messages */
+.alert {
+  padding: 15px;
+  background-color: #333;
+  color: #fff;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
